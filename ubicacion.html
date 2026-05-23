@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa de Ubicación</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+
+      /* Fondo degradado */
+      background: linear-gradient(135deg, #ff7300, #ff0000, #ffd000);
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .contenedor {
+      width: 90%;
+      max-width: 950px;
+
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+
+      border: 3px solid rgba(255,255,255,0.3);
+      border-radius: 20px;
+
+      padding: 25px;
+
+      box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+
+      text-align: center;
+      color: white;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      font-size: 36px;
+      color: #fff8dc;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.4);
+    }
+
+    p {
+      font-size: 18px;
+      margin-bottom: 20px;
+      color: #fff5e6;
+    }
+
+    .mapa {
+      width: 100%;
+      height: 500px;
+
+      border: 5px solid #ffb300;
+      border-radius: 15px;
+
+      box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+    }
+
+    .boton {
+      margin-top: 20px;
+      display: inline-block;
+
+      background: linear-gradient(45deg, #ff6600, #ff0000);
+      color: white;
+
+      padding: 14px 28px;
+      border-radius: 12px;
+
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: bold;
+
+      transition: 0.3s;
+    }
+
+    .boton:hover {
+      transform: scale(1.05);
+      background: linear-gradient(45deg, #ff9900, #ff3300);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contenedor">
+
+    <h1> Nuestra Ubicación</h1>
+
+    <p>
+      37 Blvd de los Aztecas, Cd. Azteca 3ra Sección,<br>
+      Ecatepec de Morelos, Estado de México
+    </p>
+
+    <!-- Google Maps -->
+    <iframe
+      class="mapa"
+      src="https://maps.google.com/maps?q=37%20Blvd%20de%20los%20Aztecas,%20Cd.%20Azteca%203ra%20Seccion,%20Ecatepec%20de%20Morelos,%20Estado%20de%20Mexico&t=&z=16&ie=UTF8&iwloc=&output=embed"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+
+    <br>
+
+    <a 
+      class="boton"
+      href="https://www.google.com/maps/search/?api=1&query=37+Blvd+de+los+Aztecas,+Cd.+Azteca+3ra+Seccion,+Ecatepec+de+Morelos,+Estado+de+Mexico"
+      target="_blank">
+      Abrir en Google Maps
+    </a>
+
+<style>
+    .boton-naranja {
+      background-color: orange;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      font-size: 18px;
+      border-radius: 10px;
+      display: inline-block;
+      transition: background-color 0.3s;
+    }
+
+    .boton-naranja:hover {
+      background-color: darkorange;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Botón que lleva a otra página -->
+  <a href="amlh.html" class="boton-naranja">
+    REGRESAR
+  </a>
+
+  </div>
+
+</body>
+</html>
